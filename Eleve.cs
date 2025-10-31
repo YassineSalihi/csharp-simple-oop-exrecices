@@ -49,15 +49,12 @@ namespace ConsoleApp3
         public void afficher()
         {
             Console.WriteLine($"- Nom complet : {nom} {prenom}");
-            Console.WriteLine($"\n- Notes : ");
+            Console.Write($"- Notes : ");
             for ( int i = 0; i < notes.Length ; i++)
             {
-                Console.WriteLine($"- Notes {i + 1} : {notes[i]}");
+                Console.Write($" - Notes {i + 1} : {notes[i]}");
             }
-            Console.WriteLine($"- Moyenne : {moyenne():F2}");
-            
+            Console.WriteLine($"\n- Moyenne : {moyenne():F2}");   
         }
-
-
     }
 }
